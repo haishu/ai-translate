@@ -1,0 +1,18 @@
+# 核心库
+# PyTorch，支持 CPU/GPU
+torch
+# Hugging Face Transformers
+transformers
+# MarianMT tokenizer 依赖
+sentencepiece
+
+# CLI / HTTP 服务
+flask
+
+# 支持 en/zh/sv 等语言检测
+langdetect >=1.0.9    
+
+# 可选：命令行优化
+#rich >=13.3.3
+     
+numpy <1.26
